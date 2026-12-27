@@ -5,7 +5,7 @@ from langchain_core.prompts import PromptTemplate, load_prompt
 
 load_dotenv()
 
-model = model = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
+model = ChatGoogleGenerativeAI(model="gemini-3.8-flash")
 
 st.header("Research Tool")
 
