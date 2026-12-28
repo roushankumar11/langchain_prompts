@@ -46,11 +46,5 @@ template = load_prompt("template.json")
 
 if st.button("Summerize"):
     chain = template | model
-    result = chain.invoke(
-        {
-            "paper_input": paper_input,
-            "style_input": style_input,
-            "length_input": length_input,
-        }
-    )
+    result = model.invoke(template)
     st.write(result.content)
